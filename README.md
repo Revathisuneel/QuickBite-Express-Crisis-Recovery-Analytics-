@@ -1,4 +1,4 @@
-#🍔 QuickBite Express – Data Analysis & Business Insights Project
+🍔 QuickBite Express – Data Analysis & Business Insights Project
 📌 Project Overview
 
 QuickBite Express is a simulated food-delivery startup facing operational and customer-experience challenges.
